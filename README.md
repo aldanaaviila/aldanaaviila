@@ -1,4 +1,4 @@
-# ¡Hola! Soy Aldana 👋 | Analista de Datos & Business Intelligence 📊
+# ¡Hola! Soy Aldana | Analista de Datos & Business Intelligence 📊
 
 Soy estudiante de **Desarrollo de Software**, con experiencia en **Análisis de Datos, Business Intelligence y gestión de información** aplicada a áreas de **Logística y Recursos Humanos**.
 
